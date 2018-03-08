@@ -19,5 +19,3 @@ The primary objective of "The Blockchain Charitable Trust" is to increase the fl
 * Develop website and mobile apps, enabling BCT to be open for smaller donations (from SMBs and private individuals inc. wills, trusts etc.)
 	
 * Develop physical (IoT) devices to serve as digital BCT wallets, enabling physical transportation of BTC to remote areas
-
-\[ [_Home_](Home) \]
