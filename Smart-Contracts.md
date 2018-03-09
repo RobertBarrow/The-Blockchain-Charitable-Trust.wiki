@@ -3,7 +3,8 @@
 ## Purpose 
 
 * to record Trustcoins and Assets currently held by participants
-* to track the movement of BCT and Assets between participants e.g. across international borders
+* to track the movement of Trustcoin and Assets between locations e.g. across international borders
+* to track the transfer of Trustcoin and Assets between participants e.g. international humanitarian aid
 
 ## List of Smart Contracts
 
