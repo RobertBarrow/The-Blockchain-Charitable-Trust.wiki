@@ -1,1 +1,1 @@
-### _[[Home]] / [[Objects]] / [[Trustees]] / [[Funding]] / [[Technology]]_ / [[Glossary]]
+### _[[Home]] / [[Objects]] / [[Trustees]] / [[Funding]] / [[Technology]] / [[Glossary]]_
