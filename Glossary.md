@@ -1,5 +1,5 @@
 # Glossary
-## A
+# A
 ### [[Account]]
 * [[Account Closure, Request (Smart Contract)|Request Account Closure]]
 * [[Account, Request (Smart Contract)|Request Account]]
@@ -16,7 +16,7 @@
 * [[Asset, Transfer (Smart Contract)|Transfer Asset]]
 * [[Asset, Withdraw (Smart Contract)|Withdraw Asset]]
 
-## B
+# B
 ### [[Bank]]
 ### [[BTC (Blockchain Charitable Trustcoin)|Blockchain Charitable Trustcoin]]
 ### [[Bitcoin]]
@@ -29,7 +29,7 @@
 * [[Blockchain Unique Identifier ("BUI")|Blockchain Unique Identifier]]
 ### [[Building Blocks (WFP)|https://gist.github.com/RobertBarrow/7be98d171d96900bbf049a95009e83c3]]
 
-## C
+# C
 ### [[CAF (Charitable Aid Foundation)|CAF]]
 ### [[Central Bank]]
 * [[Central Bank, Deregister (Smart Contract)|Deregister Central Bank]]
@@ -60,7 +60,7 @@
 * [[Currency, Retire (Smart Contract)|Retire Currency]]
 * [[Currency Retirement, Request (Smart Contract)|Request Currency Retirement]]
 
-## D
+# D
 ### Deposit
 * [[Deposit Asset (Smart Contract)|Deposit Asset]]
 * [[Deposit, Request (Smart Contract)|Request Deposit]]
@@ -76,34 +76,34 @@
 ### [[Distributed Ledger Technology (DLT)|https://gist.github.com/RobertBarrow/50da73e096bf09b9beebd4be0501c1fd]]
 ### [[DLT (Distributed Ledger Technology)|https://gist.github.com/RobertBarrow/50da73e096bf09b9beebd4be0501c1fd]]
 
-## E
+# E
 ### [[Entities]]
 ### [[Entity|Entities]]
 ### [[Ethereum|https://www.ethereum.org]]
 ### [[External Transfer, Request (Smart Contract)|Request External Transfer]]
 
-## F
+# F
 ### [[Fiat money|https://en.wikipedia.org/wiki/Gresham%27s_law]]
 ### [[Foundation Charitable Incorporated Organisation model (CIO)|https://gist.github.com/RobertBarrow/71bc637a903a134bbb4a03d599becb7b]]
 ### [[Fund]]
 * [[Fund, Close (Smart Contract)|Close Fund]]
 * [[Fund, Open (Smart Contract)|Open Fund]]
 
-## G
+# G
 ### [[GitHub|https://github.com/RobertBarrow/The-Blockchain-Charitable-Trust]]
 ### [[Gresham's Law]]
 
-## H
+# H
 ### [[HyperLedger]]
 
-## I
+# I
 ### [[IPFS|https://ipfs.io]]
 
-## J
+# J
 
-## K
+# K
 
-## L
+# L
 ### [[Lightning Network, The|Lightning Network]]
 ### [[Linux Foundation, The|https://gist.github.com/RobertBarrow/b70d48861dbd78dd3615b5d7f7c421cb]]
 ### [[Local Exchange Rate (LXR)|Local Exchange Rate]]
@@ -114,13 +114,13 @@
 * [[Location, Update (Smart Contract)|Update Location]]
 ### [[LXR (Local Exchange Rate)|Local Exchange Rate]]
 
-## M
+# M
 ### [[Merkel Tree|https://gist.github.com/RobertBarrow/7b9ba9819d782f8b1a8ca9b2a51a44c4]]
 
-## N
+# N
 ### [[Nonce]]
 
-## O
+# O
 ### Open
 * [[Open Collective|https://opencollective.com]]
 * [[Open Fund (Smart Contract)|Open Fund]]
@@ -128,15 +128,15 @@
 * [[Open Source]]
 ### [[Own Account Transfer (Smart Contract)|Own Account Transfer]]
 
-## P
+# P
 ### [[Pizza, Bitcoin|https://gist.github.com/RobertBarrow/a7501c12c482b06b68d41b92b703e7f9]]
 ### [[Port]]
 * [[Port, Close (Smart Contract)|Close Port]]
 * [[Port, Open (Smart Contract)|Open Port]]
 
-## Q
+# Q
 
-## R
+# R
 ### Register
 * [[Register Agent (Smart Contract)|Register Agent]]
 * [[Register Central Bank (Smart Contract)|Register Central Bank]]
@@ -157,14 +157,14 @@
 * [[Retire Container (Smart Contract)|Retire Container]]
 * [[Retire Currency (Smart Contract)|Retire Currency]]
 
-## S
+# S
 ### [[Satoshi|https://gist.github.com/RobertBarrow/c5d06948a525702fc062a7ffa9706ac5]]
 ### [[Smart Contracts]]
 ### [[Sovereign]]
 * [[Sovereign, Deregister (Smart Contract)|Deregister Sovereign]]
 * [[Sovereign, Register (Smart Contract)|Register Sovereign]]
 
-## T
+# T
 ### [[Territory]]
 * [[Territory, Create (Smart Contract)|Create Territory]]
 * [[Territory, Transfer (Smart Contract)|Transfer Territory]]
@@ -185,24 +185,24 @@
 * [[Trustcoin, Transfer (Smart Contract)|Transfer Trustcoin]]
 * [[Trustcoin, Withdraw (Smart Contract)|Withdraw Trustcoin]]
 
-## U
+# U
 ### Update
 * [[Update Central Bank (Smart Contract)|Update Central Bank]]
 * [[Update Container (Smart Contract)|Update Container]]
 * [[Update Local Exchange Rate (Smart Contract)|Update Local Exchange Rate]]
 * [[Update Location (Smart Contract)|Update Location]]
 
-## V
+# V
 
-## W
+# W
 ### Withdraw
 * [[Withdrawal, Request (Smart Contract)|Request Withdrawal]]
 * [[Withdraw Asset (Smart Contract)|Withdraw Asset]]
 * [[Withdraw Trustcoin (Smart Contract)|Withdraw Trustcoin]]
 ### [[World Food Programme (Building Blocks)|https://gist.github.com/RobertBarrow/7be98d171d96900bbf049a95009e83c3]]
 
-## X
+# X
 
-## Y
+# Y
 
-## Z
+# Z
