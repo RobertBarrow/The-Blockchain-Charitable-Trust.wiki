@@ -1,4 +1,10 @@
 # Glossary
+
+* _GCB - Government Central Bank_
+* _GSC - Government's Sovereign Currency [as used locally for Legal Tender]_
+* _LXR - Local exchange rate [i.e. the amount of GSC that is equivalent to a single BCT]_
+* _UOM - Unit of Measure_
+
 # A
 ### [[Account]]
 * [[Account Closure, Request (Smart Contract)|Request Account Closure]]
@@ -83,7 +89,7 @@
 ### [[External Transfer, Request (Smart Contract)|Request External Transfer]]
 
 # F
-### [[Fiat money|https://en.wikipedia.org/wiki/Gresham%27s_law]]
+### [[Fiat money|https://en.wikipedia.org/wiki/Fiat_money]]
 ### [[Foundation Charitable Incorporated Organisation model (CIO)|https://gist.github.com/RobertBarrow/71bc637a903a134bbb4a03d599becb7b]]
 ### [[Fund]]
 * [[Fund, Close (Smart Contract)|Close Fund]]
@@ -91,7 +97,10 @@
 
 # G
 ### [[GitHub|https://github.com/RobertBarrow/The-Blockchain-Charitable-Trust]]
-### [[Gresham's Law]]
+### [[Government Central Bank (GSC)|Government Central Bank]]
+### [[GSC (Government Central Bank)|Government Central Bank]]
+
+### [[Gresham's Law|https://en.wikipedia.org/wiki/Gresham%27s_law]]
 
 # H
 ### [[HyperLedger]]
