@@ -19,26 +19,26 @@
 
 # B
 ### [[Bank]]
-### [[BTC (Blockchain Charitable Trustcoin)|Blockchain Charitable Trustcoin]]
+### [[BTC ("Blockchain Charitable Trustcoin")|Blockchain Charitable Trustcoin]]
 ### [[Bitcoin]]
 * [[Bitcoin Pizza|https://gist.github.com/RobertBarrow/a7501c12c482b06b68d41b92b703e7f9]]
 * [[Bitcoin Wallet]]
 ### [[Blockchain|https://www.blockchain.com]]
 * [[Blockchain Charitable Trust, The|HOME]]
-* [[Blockchain Charitable Trustcoin (BCT)|Blockchain Charitable Trustcoin]]
+* [[Blockchain Charitable Trustcoin ("BCT")|Blockchain Charitable Trustcoin]]
 * [[Blockchain Technology]]
 * [[Blockchain Unique Identifier ("BUI")|Blockchain Unique Identifier]]
 ### [[Building Blocks (WFP)|https://gist.github.com/RobertBarrow/7be98d171d96900bbf049a95009e83c3]]
 
 # C
-### [[CAF (Charitable Aid Foundation)|CAF]]
+### [[CAF ("Charitable Aid Foundation")|CAF]]
 ### [[Central Bank]]
 * [[Central Bank, Deregister (Smart Contract)|Deregister Central Bank]]
 * [[Central Bank, Register (Smart Contract)|Register Central Bank]]
 * [[Central Bank, Update (Smart Contract)|Update Central Bank]]
-### [[Charitable Aid Foundation (CAF)|CAF]]
-### [[Charitable Incorporated Organisation (CIO)|https://gist.github.com/RobertBarrow/71bc637a903a134bbb4a03d599becb7b]]
-### [[CIO (Charitable Incorporated Organisation)|https://gist.github.com/RobertBarrow/71bc637a903a134bbb4a03d599becb7b]]
+### [[Charitable Aid Foundation ("CAF")|CAF]]
+### [[Charitable Incorporated Organisation ("CIO")|https://gist.github.com/RobertBarrow/71bc637a903a134bbb4a03d599becb7b]]
+### [[CIO ("Charitable Incorporated Organisation")|https://gist.github.com/RobertBarrow/71bc637a903a134bbb4a03d599becb7b]]
 ### Close
 * [[Close Fund (Smart Contract)|Close Fund]]
 * [[Close Port (Smart Contract)|Close Port]]
@@ -74,8 +74,8 @@
 * [[Deregister Sovereign (Smart Contract)|Deregister Sovereign]]
 ### [[Destroy Trustcoin (Smart Contract)|Destroy Trustcoin]]
 ### [[Distribute Trustcoin (Smart Contract)|Distribute Trustcoin]]
-### [[Distributed Ledger Technology (DLT)|https://gist.github.com/RobertBarrow/50da73e096bf09b9beebd4be0501c1fd]]
-### [[DLT (Distributed Ledger Technology)|https://gist.github.com/RobertBarrow/50da73e096bf09b9beebd4be0501c1fd]]
+### [[Distributed Ledger Technology ("DLT")|https://gist.github.com/RobertBarrow/50da73e096bf09b9beebd4be0501c1fd]]
+### [[DLT ("Distributed Ledger Technology")|https://gist.github.com/RobertBarrow/50da73e096bf09b9beebd4be0501c1fd]]
 
 # E
 ### [[Entities]]
@@ -85,18 +85,18 @@
 
 # F
 ### [[Fiat money|https://en.wikipedia.org/wiki/Fiat_money]]
-### [[Foundation Charitable Incorporated Organisation model (CIO)|https://gist.github.com/RobertBarrow/71bc637a903a134bbb4a03d599becb7b]]
+### [[Foundation Charitable Incorporated Organisation model ("CIO")|https://gist.github.com/RobertBarrow/71bc637a903a134bbb4a03d599becb7b]]
 ### [[Fund]]
 * [[Fund, Close (Smart Contract)|Close Fund]]
 * [[Fund, Open (Smart Contract)|Open Fund]]
 
 # G
-### [[GCB (Government Central Bank)|Government Central Bank]]
+### [[GCB ("Government Central Bank")|Government Central Bank]]
 ### [[GitHub|https://github.com/RobertBarrow/The-Blockchain-Charitable-Trust]]
-### [[Government Central Bank (GCB)|Government Central Bank]]
-### [[Government Sovereign Currency (GSC)|Government Sovereign Currency]]
+### [[Government Central Bank ("GCB")|Government Central Bank]]
+### [[Government Sovereign Currency ("GSC")|Government Sovereign Currency]]
 ### [[Gresham's Law|https://en.wikipedia.org/wiki/Gresham%27s_law]]
-### [[GSC (Government Sovereign Currency)|Government Sovereign Currency]]
+### [[GSC ("Government Sovereign Currency")|Government Sovereign Currency]]
 
 # H
 ### [[HyperLedger]]
@@ -111,13 +111,13 @@
 # L
 ### [[Lightning Network, The|Lightning Network]]
 ### [[Linux Foundation, The|https://gist.github.com/RobertBarrow/b70d48861dbd78dd3615b5d7f7c421cb]]
-### [[Local Exchange Rate (LXR)|Local Exchange Rate]]
+### [[Local Exchange Rate ("LXR")|Local Exchange Rate]]
 * [[Local Exchange Rate, Update (Smart Contract)|Update Local Exchange Rate]]
 ### [[Location]]
 * [[Location, Deregister (Smart Contract)|Deregister Location]]
 * [[Location, Register (Smart Contract)|Register Location]]
 * [[Location, Update (Smart Contract)|Update Location]]
-### [[LXR (Local Exchange Rate)|Local Exchange Rate]]
+### [[LXR ("Local Exchange Rate")|Local Exchange Rate]]
 
 # M
 ### [[Merkel Tree|https://gist.github.com/RobertBarrow/7b9ba9819d782f8b1a8ca9b2a51a44c4]]
@@ -191,8 +191,8 @@
 * [[Trustcoin, Withdraw (Smart Contract)|Withdraw Trustcoin]]
 
 # U
-### [[Unit of Measure (UOM)|Unit Of Measure]]
-### [[UOM (Unit of Measure)|Unit Of Measure]]
+### [[Unit of Measure ("UOM")|Unit Of Measure]]
+### [[UOM ("Unit of Measure")|Unit Of Measure]]
 ### Update
 * [[Update Central Bank (Smart Contract)|Update Central Bank]]
 * [[Update Container (Smart Contract)|Update Container]]
