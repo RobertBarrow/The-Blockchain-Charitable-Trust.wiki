@@ -1,10 +1,5 @@
 # Glossary
 
-* _GCB - Government Central Bank_
-* _GSC - Government's Sovereign Currency [as used locally for Legal Tender]_
-* _LXR - Local exchange rate [i.e. the amount of GSC that is equivalent to a single BCT]_
-* _UOM - Unit of Measure_
-
 # A
 ### [[Account]]
 * [[Account Closure, Request (Smart Contract)|Request Account Closure]]
@@ -96,11 +91,12 @@
 * [[Fund, Open (Smart Contract)|Open Fund]]
 
 # G
+### [[GCB (Government Central Bank)|Government Central Bank]]
 ### [[GitHub|https://github.com/RobertBarrow/The-Blockchain-Charitable-Trust]]
-### [[Government Central Bank (GSC)|Government Central Bank]]
-### [[GSC (Government Central Bank)|Government Central Bank]]
-
+### [[Government Central Bank (GCB)|Government Central Bank]]
+### [[Government Sovereign Currency (GSC)|Government Sovereign Currency]]
 ### [[Gresham's Law|https://en.wikipedia.org/wiki/Gresham%27s_law]]
+### [[GSC (Government Sovereign Currency)|Government Sovereign Currency]]
 
 # H
 ### [[HyperLedger]]
@@ -195,6 +191,8 @@
 * [[Trustcoin, Withdraw (Smart Contract)|Withdraw Trustcoin]]
 
 # U
+### [[Unit of Measure (UOM)|Unit Of Measure]]
+### [[UOM (Unit of Measure)|Unit Of Measure]]
 ### Update
 * [[Update Central Bank (Smart Contract)|Update Central Bank]]
 * [[Update Container (Smart Contract)|Update Container]]
