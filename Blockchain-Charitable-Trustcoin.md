@@ -7,9 +7,9 @@
 
 #### Usage
 
-* BCT would be a virtual currency on a decentralised public ledger, meaning that no sovereign entity has overall control (i.e. no GCB)
+* BCT would be a virtual currency on a decentralised public ledger, meaning that no sovereign entity has overall control (i.e. BCT is not a fiat currency)
 * Non-fungible nature of a BCTs would give an unprecedented transparency to the use of charitable donations and international aid
-* LXRs could be controlled by each GCB and reviewed periodically; this would be akin to them setting their GSC's base interest rate
+* The Local Exchange Rates ("LXR") would be controlled by each Government's Central Bank ("GCB") and reviewed periodically; this would be akin to them setting the base interest rate on a fiat currency.
 * GCBs could lower the LXR to encourage charitable donations to be made in their territories 
 * GCBs could raise the LXR to encourage foreign aid to be sent to their territories
 * GCBs could hold a reserve of BCT in the ledger in the same way that they might hold a reserve of physical assets (e.g. gold)
