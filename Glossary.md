@@ -80,7 +80,9 @@
 # E
 ### [[Entities]]
 ### [[Entity|Entities]]
+### [[EOA ("Externally Owned Account")|Externally Owned Account]]
 ### [[Ethereum|https://www.ethereum.org]]
+### [[Externally Owned Account ("EOA")|Externally Owned Account]]
 ### [[External Transfer, Request (Smart Contract)|Request External Transfer]]
 
 # F
